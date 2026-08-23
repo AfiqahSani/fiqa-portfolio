@@ -65,17 +65,17 @@ onUnmounted(() => window.removeEventListener('hashchange', updatePage))
         </header>
 
         <main id="top" class="flex-1">
-          <section class="site-container grid items-center gap-14 py-20 md:min-h-[720px] md:grid-cols-[1.1fr_.9fr] md:py-24">
-            <div class="reveal">
+          <section class="site-container hero-spotlight grid items-center gap-4 py-30 md:min-h-[720px] md:grid-cols-[1.15fr_.85fr] md:py-34">
+            <div class="reveal hero-copy">
               <p class="hero-line"><span class="wave-hand" aria-label="Waving hand" role="img">👋</span> Hello there!</p>
-              <h1 class="hero-name">I'm Afiqah Sani :)</h1>
+              <h1 class="hero-name">I'm Afiqah Sani. I was a Software Engineer for almost 4 years at Dell Technologies, then moved into a different sector :D. Currently, I am an IT Officer focusing on <span class="typing-text">Digital Transformation.</span></h1>
             </div>
           </section>
 
           <section id="work" class="site-container py-24 md:py-36">
             <div class="section-rule reveal">
-              <p class="eyebrow">01 — Selected work</p>
-              <h2>A few things<br><span class="font-display italic text-lime">I've made.</span></h2>
+              <p class="eyebrow">Achievements and past projects</p>
+              <h2>A few things<br><span class="font-display italic text-lime">Selected Projects</span></h2>
             </div>
           </section>
         </main>
