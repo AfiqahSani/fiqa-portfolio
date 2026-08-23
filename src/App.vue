@@ -6,7 +6,7 @@ import Library from './Library.vue'
 const menuOpen = ref(false)
 const currentPage = ref(window.location.hash.slice(1) || 'home')
 const navItems = [
-  { name: 'Selected Projects', href: '#work', iconClass: 'work' },
+  { name: 'Achievements', href: '#work', iconClass: 'work' },
   { name: 'Interests', href: '#interests', iconClass: 'interests' },
   { name: 'Library', href: '#library', iconClass: 'library' },
 ]
@@ -65,17 +65,17 @@ onUnmounted(() => window.removeEventListener('hashchange', updatePage))
         </header>
 
         <main id="top" class="flex-1">
-          <section class="site-container hero-spotlight grid items-center gap-4 py-30 md:min-h-[720px] md:grid-cols-[1.15fr_.85fr] md:py-34">
+          <section class="site-container hero-spotlight grid items-center gap-3 py-12 md:min-h-[180px] md:grid-cols-[1.15fr_.85fr] md:py-16">
             <div class="reveal hero-copy">
               <p class="hero-line"><span class="wave-hand" aria-label="Waving hand" role="img">👋</span> Hello there!</p>
-              <h1 class="hero-name">I'm Afiqah Sani. I was a Software Engineer for almost 4 years at Dell Technologies, then moved into a different sector :D. Currently, I am an IT Officer focusing on <span class="typing-text">Digital Transformation.</span></h1>
+              <h3 class="hero-name">I'm Afiqah Sani. I was a Software Engineer for almost 4 years at Dell Technologies, then moved into a different sector :D. Currently, I am an IT Officer focusing on <span class="typing-text">Digital Transformation.</span></h3>
             </div>
           </section>
 
           <section id="work" class="site-container py-24 md:py-36">
             <div class="section-rule reveal">
               <p class="eyebrow">Achievements and past projects</p>
-              <h2>A few things<br><span class="font-display italic text-lime">Selected Projects</span></h2>
+              <h2><br><span class="font-display italic text-lime">Selected Projects</span></h2>
             </div>
           </section>
         </main>

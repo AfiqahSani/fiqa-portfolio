@@ -99,15 +99,19 @@ button { font: inherit; }
 .shelf-bottom { height: 1.1rem; margin-top: 1.5rem; background: #c7d84b; box-shadow: 0 8px 0 rgb(199 216 75 / .18); }
 .hero-spotlight {
   max-width: 1500px;
+  margin-bottom: 0;
 }
 .hero-copy {
   max-width: 1000px;
 }
+#work {
+  padding-top: 4rem;
+}
 .hero-line, .hero-name {
   margin: 0;
   font-family: 'DM Mono', Consolas, monospace;
-  font-size: clamp(1.5rem, 2vw, 2.2rem);
-  line-height: 1.3;
+  font-size: clamp(1.2rem, 1.8vw, 1.8rem);
+  line-height: 1.25;
   letter-spacing: .04em;
   color: #f4f0e8;
 }
@@ -117,17 +121,30 @@ button { font: inherit; }
   gap: .5rem;
 }
 .hero-name {
-  margin-top: 1rem;
+  margin-top: .75rem;
   font-weight: 700;
 }
 .typing-text {
+  position: relative;
   display: inline-block;
-  width: 0;
+  width: 25ch;
+  min-width: 25ch;
   max-width: 100%;
   overflow: hidden;
   white-space: nowrap;
-  border-right: 2px solid #c7d84b;
+  color: transparent;
   vertical-align: bottom;
+}
+.typing-text::before {
+  content: 'Digital Transformation.';
+  position: absolute;
+  inset: 0 auto 0 0;
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  color: #f4f0e8;
+  border-right: 2px solid #c7d84b;
   animation: typing 6.4s steps(24, end) infinite, blink 0.7s step-end infinite;
 }
 .wave-hand {
@@ -145,9 +162,9 @@ button { font: inherit; }
   80% { transform: rotate(-8deg); }
 }
 @keyframes typing {
-  0%, 20% { width: 0; }
-  32%, 62% { width: 25ch; }
-  72%, 100% { width: 0; }
+  0%, 20% { clip-path: inset(0 100% 0 0); }
+  32%, 62% { clip-path: inset(0 0 0 0); }
+  72%, 100% { clip-path: inset(0 100% 0 0); }
 }
 @keyframes blink {
   50% { border-color: transparent; }
