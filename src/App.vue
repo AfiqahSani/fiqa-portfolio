@@ -6,7 +6,7 @@ import Library from './Library.vue'
 const menuOpen = ref(false)
 const currentPage = ref(window.location.hash.slice(1) || 'home')
 const navItems = [
-  { name: 'Work', href: '#work', iconClass: 'work' },
+  { name: 'Selected Projects', href: '#work', iconClass: 'work' },
   { name: 'Interests', href: '#interests', iconClass: 'interests' },
   { name: 'Library', href: '#library', iconClass: 'library' },
 ]
@@ -27,10 +27,13 @@ onUnmounted(() => window.removeEventListener('hashchange', updatePage))
     <div class="flex min-h-screen flex-col md:flex-row">
       <aside class="hidden min-h-screen w-52 shrink-0 border-r border-paper/20 bg-[#1d1d1d] px-5 py-7 md:flex md:flex-col md:justify-between">
         <div class="flex flex-col gap-10">
-          <a class="flex items-center gap-3 font-bold tracking-tight" href="#top" @click="menuOpen = false">
-            <span class="grid size-8 place-items-center rounded-full border border-paper font-mono text-[10px]">AS</span>
-            <span>Afiqah Sani</span>
-          </a>
+          <div class="flex flex-col gap-2">
+            <a class="flex items-center gap-3 font-bold tracking-tight" href="#top" @click="menuOpen = false">
+              <span class="grid size-8 place-items-center rounded-full border border-paper font-mono text-[10px]">AS</span>
+              <span>Afiqah Sani</span>
+            </a>
+            <span class="flex items-center gap-3 pl-11 font-mono text-[9px] uppercase tracking-wider text-paper/60"><i class="spinner-grow" role="status" aria-label="Availability status"></i> Not Sure Yet</span>
+          </div>
 
           <nav class="pixel-nav" aria-label="Main navigation">
             <a v-for="item in navItems" :key="item.name" :href="item.href" class="pixel-nav-item" :class="item.iconClass" @click="menuOpen = false">
@@ -39,8 +42,6 @@ onUnmounted(() => window.removeEventListener('hashchange', updatePage))
             </a>
           </nav>
         </div>
-
-        <span class="flex items-center gap-3 font-mono text-[9px] uppercase tracking-wider text-paper/60"><i class="spinner-grow" role="status" aria-label="Availability status"></i> Not Sure Yet</span>
       </aside>
 
       <div class="flex flex-1 flex-col">
@@ -66,7 +67,8 @@ onUnmounted(() => window.removeEventListener('hashchange', updatePage))
         <main id="top" class="flex-1">
           <section class="site-container grid items-center gap-14 py-20 md:min-h-[720px] md:grid-cols-[1.1fr_.9fr] md:py-24">
             <div class="reveal">
-              <p class="eyebrow">Just a soft girl in tech world <span>Passionate About Data, Driven by Impact</span></p>
+              <p class="hero-line"><span class="wave-hand" aria-label="Waving hand" role="img">👋</span> Hello there!</p>
+              <h1 class="hero-name">I'm Afiqah Sani :)</h1>
             </div>
           </section>
 
@@ -79,8 +81,8 @@ onUnmounted(() => window.removeEventListener('hashchange', updatePage))
         </main>
 
         <footer class="site-container flex flex-col gap-4 border-t border-paper/20 py-7 font-mono text-[9px] uppercase tracking-wider text-paper/45 sm:flex-row sm:items-center sm:justify-between">
-          <span>© 2026 Afiqah Sani</span>
-          <span>Designed with intent / Built with care</span>
+          <span>© 2026 AS</span>
+          <span>Passionate About Data, Driven by Impact</span>
           <a class="text-paper transition hover:text-coral" href="#top">Back to top ↑</a>
         </footer>
       </div>

@@ -91,8 +91,8 @@
     </main>
 
     <footer class="site-container flex flex-col gap-4 border-t border-paper/20 py-7 font-mono text-[9px] uppercase tracking-wider text-paper/45 sm:flex-row sm:items-center sm:justify-between">
-      <span>© 2026 Afiqah Sani</span>
-      <span>Designed with intent / Built with care</span>
+      <span>© 2026 AS</span>
+      <span>Passionate About Data, Driven by Impact</span>
       <a class="text-paper transition hover:text-coral" href="#top">Back to top ↑</a>
     </footer>
   </div>
