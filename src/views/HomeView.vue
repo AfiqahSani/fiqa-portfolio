@@ -85,17 +85,17 @@ const projects: Project[] = [
 ]
 
 const toolkit = [
-  ['Engineering', 'Python', 'TypeScript', 'Angular', 'PowerShell', 'SQL'],
+  ['Engineering', 'Python', 'TypeScript', 'Angular', 'PowerShell', 'SQL', 'Vue.js'],
   ['Automation', 'Intune', 'Power Automate', 'Google Apps Script'],
   ['Data & AI', 'Power BI', 'Data Processing', 'RAG Exploration'],
-  ['Tools', 'Git', 'GitHub', 'VS Code', 'Postman'],
+  ['Tools', 'Git', 'GitHub', 'VS Code', 'Microsoft SQL Server', 'DBeaver', 'Greenplum', 'Postman'],
 ]
 
 const books = [
-  { title: 'The Midnight Library', author: 'Matt Haig', theme: 'CHOICE / POSSIBILITY', note: 'For the doors we never opened.' },
+  { title: 'Pride and Prejudice', author: 'Jane Austen', theme: 'CLASSICS', note: "It's always 'wyd' and never 'yhbmbasaililily.inwtbpfytdo'" },
   { title: 'Atomic Habits', author: 'James Clear', theme: 'SYSTEMS / PRACTICE', note: 'Small changes, repeated.' },
-  { title: 'Tomorrow, and Tomorrow, and Tomorrow', author: 'Gabrielle Zevin', theme: 'CREATIVITY / FRIENDSHIP', note: 'Friendship as a creative practice.' },
-  { title: 'The Design of Everyday Things', author: 'Don Norman', theme: 'DESIGN / PEOPLE', note: 'Good design disappears into use.' },
+  { title: 'Powerless', author: 'Lauren Roberts', theme: 'FANTASY', note: 'Whats your favourite color? Mine is blue. (iykyk)' },
+  { title: 'All The Bright Places', author: 'Jennifer Niven', theme: 'CONNECTION / PEOPLE', note: 'DO,IWATYAMTF.' },
 ]
 
 const filteredProjects = computed(() =>
@@ -165,7 +165,7 @@ onUnmounted(() => window.removeEventListener('keydown', closeModal))
       <div class="header-inner">
         <a href="#index" class="brand" aria-label="Afiqah Sani home">
           <span>AS<span class="brand-dot">.</span></span>
-          <span class="brand-detail">AFIQAH SANI<br>TECHNOLOGY PROFESSIONAL</span>
+          <span class="brand-detail">AFIQAH SANI<br>TECH ENTHUSIAST</span>
         </a>
         <div class="header-actions">
           <nav class="desktop-nav" aria-label="Main navigation">
@@ -195,12 +195,12 @@ onUnmounted(() => window.removeEventListener('keydown', closeModal))
         </div>
         <div class="hero-grid">
           <div class="hero-copy">
-            <p class="hero-kicker"><i></i>THE ART OF ENGINEERING</p>
+            <!-- <p class="hero-kicker"><i></i></p> -->
             <h1>Somewhere between<br><em>logic</em> &amp; <em>imagination.</em></h1>
             <div class="hero-description">
               <span>(01)</span>
               <div>
-                <p>I design systems, explore intelligence, and turn complex ideas into meaningful digital experiences.</p>
+                <p>I enjoy design systems, explore intelligence, and turn complex ideas into meaningful digital experiences.</p>
                 <a class="text-link" href="#work">Explore my world <span>↗</span></a>
               </div>
             </div>
@@ -223,14 +223,14 @@ onUnmounted(() => window.removeEventListener('keydown', closeModal))
             </div>
           </div>
           <div class="about-copy">
-            <h2>An engineer by profession.<br><em>A curious mind by nature.</em></h2>
+            <h2>Tech by profession.<br><em>A curious mind by nature.</em></h2>
             <div class="about-body">
-              <p>I'm Afiqah Sani, a Malaysian technology professional working in digital transformation, with a foundation in software engineering. I'm interested in understanding complexity—and finding a clearer, more considered way through it.</p>
+              <p>Yoohoo! I'm Afiqah Sani, a Malaysian tech enthusiast, currently working in digital transformation field. I'm interested in understanding complexity and finding a clearer, more considered way through it. Also, a HUUUGEE fan or Artemis II :3</p>
               <p>From designing better systems to exploring intelligent technologies, I follow the questions that connect people, ideas, and possibility. AI, architecture, mathematics, and space keep that curiosity in motion.</p>
             </div>
             <dl class="profile-list">
               <div><dt>Current Focus</dt><dd>Digital Transformation</dd></div>
-              <div><dt>Foundation</dt><dd>Software Engineering</dd></div>
+              <div><dt>Foundation</dt><dd>Information Technology</dd></div>
               <div><dt>Interests</dt><dd>AI, Architecture, Mathematics, Space</dd></div>
               <div><dt>Approach</dt><dd>Observe / Question / Engineer / Refine</dd></div>
             </dl>
@@ -247,10 +247,9 @@ onUnmounted(() => window.removeEventListener('keydown', closeModal))
               <article>
                 <i class="timeline-dot active"></i>
                 <span>2025 — PRESENT</span>
-                <h3>Pegawai Teknologi Maklumat</h3>
-                <p>Jabatan Digital Negara</p>
-                <p class="muted">Placement at Kementerian Perpaduan Negara</p>
-                <p class="muted">Digital transformation and automation.</p>
+                <h3>Digital Solutions/ Solutions Architect</h3>
+                <p>National Digital Department (Placement at Ministry)</p>
+                <p class="muted">Digital transformation, Data Analysis and automation.</p>
               </article>
               <article>
                 <i class="timeline-dot"></i>
@@ -313,8 +312,8 @@ onUnmounted(() => window.removeEventListener('keydown', closeModal))
 
       <section id="toolkit" class="section-pad reveal">
         <div class="section-inner">
-          <p class="section-label"><span>05</span><i></i>TOOLKIT / A WORKING VOCABULARY</p>
-          <h2 class="toolkit-heading">Tools are temporary.<br><em>Thinking is foundational.</em></h2>
+          <p class="section-label"><span>05</span><i></i>SKILLS / A WORKING VOCABULARY</p>
+          <h2 class="toolkit-heading">Skills are learnable.<br><em>Thinking is foundational.</em></h2>
           <div class="toolkit-grid">
             <div v-for="(group, index) in toolkit" :key="group[0]">
               <span>0{{ index + 1 }} / {{ group[0].toUpperCase() }}</span>
@@ -346,7 +345,7 @@ onUnmounted(() => window.removeEventListener('keydown', closeModal))
       <section id="philosophy" class="philosophy-section reveal">
         <div class="philosophy-word" aria-hidden="true">POSSIBILITY / POSSIBILITY</div>
         <div class="section-inner">
-          <div class="philosophy-meta"><span>07 / PHILOSOPHY</span><span>∴</span></div>
+          <div class="philosophy-meta"><span>07 / JUST RANDOMW QUOTES</span><span>∴</span></div>
           <blockquote>“To understand a system<br>is to imagine what it<br><em>could become.</em>”</blockquote>
           <p><i></i>AN ONGOING PRACTICE OF CURIOSITY</p>
         </div>
@@ -358,10 +357,10 @@ onUnmounted(() => window.removeEventListener('keydown', closeModal))
           <div class="contact-grid">
             <div><h2>Have an interesting<br><em>problem to solve?</em></h2><p>A shared curiosity. A better way of doing things. An idea that doesn’t quite fit in a box. Let’s begin there.</p></div>
             <div class="contact-links">
-              <a href="#contact">GitHub <small>ADD LINK</small><span>↗</span></a>
-              <a href="#contact">LinkedIn <small>ADD LINK</small><span>↗</span></a>
-              <a href="#contact">Email <small>ADD LINK</small><span>↗</span></a>
-              <a href="#contact">Résumé <small>ADD LINK</small><span>↗</span></a>
+              <a href="https://github.com/AfiqahSani">GitHub (I shall tell you, I barely push :/)<small></small><span>↗</span></a>
+              <a href="https://www.linkedin.com/in/afiqahsani/">LinkedIn <small></small><span>↗</span></a>
+              <a href="mailto:afiqahSani088@gmail.com">Email <small></small><span>↗</span></a>
+              <a href="#contact">Resume <small>can't this be consider as my resume? 🙏</small><span>↗</span></a>
             </div>
           </div>
         </div>
