@@ -6,13 +6,13 @@
           <span class="grid size-8 place-items-center rounded-full border border-paper font-mono text-[10px]">AS</span>
           <span>Afiqah Sani</span>
         </a>
-        <span class="font-mono text-[10px] uppercase tracking-wider text-paper/50">NASA / LUNAR STUDIES / 02</span>
+        <a class="font-mono text-[10px] uppercase tracking-wider text-paper/60 transition hover:text-coral" href="#top">Back home <span class="text-coral">↗</span></a>
       </div>
     </header>
 
     <main id="interests" class="site-container py-20 md:py-32">
       <section class="section-rule reveal">
-          <p class="eyebrow">02 — Interests / Mission log</p>
+          <p class="eyebrow">My Interests with the Space</p>
         <div>
           <h1>Always looking<br>up at the <span class="font-display italic text-lime">moon.</span></h1>
           <p class="mt-8 max-w-md text-base leading-7 text-paper/60">A space for the subjects that pull me beyond the everyday: NASA missions, lunar landscapes, and the beautiful scale of what we still do not know.</p>
