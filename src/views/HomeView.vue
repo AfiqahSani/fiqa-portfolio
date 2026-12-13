@@ -211,7 +211,7 @@ onUnmounted(() => window.removeEventListener('keydown', closeModal))
           <div class="portrait-column">
             <p class="section-label"><span>02</span>ABOUT ME :D</p>
             <div class="portrait" role="img" aria-label="Portrait of Afiqah Sani">
-              <img :src="portraitUrl" alt="Afiqah Sani wearing a hijab" />
+              <img :src="portraitUrl" alt="Afiqah Sani" />
             </div>
           </div>
           <div class="about-copy">
