@@ -45,6 +45,6 @@ describe('word-search puzzle', () => {
 
   it('rejects invalid or non-straight selections', () => {
     expect(validateSelection(case001.grid, { row: 0, col: 0 }, { row: 1, col: 1 }, 'LEDGER')).toBe(false)
-    expect(validateSelection(case001.grid, { row: 0, col: 0 }, { row: 0, col: 5 }, 'ORCHID')).toBe(false)
+    expect(validateSelection(case001.grid, { row: 0, col: 0 }, { row: 0, col: 5 }, 'yellow tulip')).toBe(false)
   })
 })

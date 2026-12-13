@@ -54,7 +54,7 @@ watch(stage, () => {
   <div class="case-files-app">
     <header class="case-files-header">
       <RouterLink to="/" class="case-files-back">← BACK TO PORTFOLIO</RouterLink>
-      <div><span>THE CASE FILES</span><small>CASE NO. {{ case001.number }} / {{ case001.difficulty }}</small></div>
+      <div><small>CASE NO. {{ case001.number }} / {{ case001.difficulty }}</small></div>
       <RouterLink to="/" class="case-files-brand">AS<span>.</span></RouterLink>
     </header>
 

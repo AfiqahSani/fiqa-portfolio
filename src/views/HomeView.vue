@@ -16,8 +16,8 @@ type Project = {
   reflection: string
 }
 
-const navigation = ['Index', 'About', 'Work', 'Books', 'Contact', 'Games']
-const active = ref('Index')
+const navigation = ['Main', 'About', 'Work', 'Books', 'Contact', 'Games']
+const active = ref('Main')
 const dark = ref(false)
 const menuOpen = ref(false)
 const projectFilter = ref<'All' | 'Experiments' | 'Experience'>('All')
@@ -165,7 +165,7 @@ onUnmounted(() => window.removeEventListener('keydown', closeModal))
       <div class="header-inner">
         <a href="#index" class="brand" aria-label="Afiqah Sani home">
           <span>AS<span class="brand-dot">.</span></span>
-          <span class="brand-detail">AFIQAH SANI<br>TECH ENTHUSIAST</span>
+          <span class="brand-detail">AFIQAH SANI<br>TECH ENTHUSIAST. BASED IN MALAYSIA</span>
         </a>
         <div class="header-actions">
           <nav class="desktop-nav" aria-label="Main navigation">
@@ -187,37 +187,29 @@ onUnmounted(() => window.removeEventListener('keydown', closeModal))
 
     <main>
       <section id="index" class="hero">
-        <div class="hero-backdrop" aria-hidden="true">LOGIC/IMAGINATION</div>
-        <div class="hero-accent" aria-hidden="true"></div>
+        <div class="hero-backdrop" aria-hidden="true">AFIQAH SANI</div>
         <div class="hero-meta">
           <span class="status"><i></i>A work in progress. Always.</span>
-          <span class="volume">Personal portfolio — Vol. 03</span>
+          <span class="volume">Personal portfolio Vol. 03</span>
         </div>
         <div class="hero-grid">
           <div class="hero-copy">
             <!-- <p class="hero-kicker"><i></i></p> -->
-            <h1>Somewhere between<br><em>logic</em> &amp; <em>imagination.</em></h1>
+            <h1>Just a place where I dump<br><em>experiences</em> &amp; <em>and random hobbies.</em></h1>
             <div class="hero-description">
-              <span>(01)</span>
-              <div>
-                <p>I enjoy design systems, explore intelligence, and turn complex ideas into meaningful digital experiences.</p>
-                <a class="text-link" href="#work">Explore my world <span>↗</span></a>
-              </div>
             </div>
           </div>
         </div>
         <div class="hero-footer">
-          <p>SOFTWARE ENGINEERING <b>/</b> DIGITAL TRANSFORMATION <b>/</b> AI EXPLORATION</p>
-          <span>◎ BASED IN MALAYSIA</span>
           <a href="#about">SCROLL TO EXPLORE <span>↓</span></a>
         </div>
       </section>
 
       <section id="about" class="about-section reveal">
-        <div class="about-word" aria-hidden="true">HUMAN / SYSTEM</div>
+        <div class="about-word" aria-hidden="true">MEEEEEEEEE</div>
         <div class="section-inner about-grid">
           <div class="portrait-column">
-            <p class="section-label"><span>02</span><i></i>ABOUT / THE HUMAN ELEMENT</p>
+            <p class="section-label"><span>02</span>ABOUT ME :D</p>
             <div class="portrait" role="img" aria-label="Portrait of Afiqah Sani">
               <img :src="portraitUrl" alt="Afiqah Sani wearing a hijab" />
             </div>
@@ -225,7 +217,7 @@ onUnmounted(() => window.removeEventListener('keydown', closeModal))
           <div class="about-copy">
             <h2>Tech by profession.<br><em>A curious mind by nature.</em></h2>
             <div class="about-body">
-              <p>Yoohoo! I'm Afiqah Sani, a Malaysian tech enthusiast, currently working in digital transformation field. I'm interested in understanding complexity and finding a clearer, more considered way through it. Also, a HUUUGEE fan or Artemis II :3</p>
+              <p>Yoohoo! I'm Afiqah Sani, a Malaysian tech enthusiast, currently working in digital transformation field. I'm interested in understanding complexity and finding a clearer, more considered way through it. Also, a HUUUGEE fan of Artemis II :3</p>
               <p>From designing better systems to exploring intelligent technologies, I follow the questions that connect people, ideas, and possibility. AI, architecture, mathematics, and space keep that curiosity in motion.</p>
             </div>
             <dl class="profile-list">
@@ -240,9 +232,9 @@ onUnmounted(() => window.removeEventListener('keydown', closeModal))
 
       <section id="experience" class="section-pad reveal">
         <div class="section-inner">
-          <p class="section-label"><span>03</span><i></i>EXPERIENCE / A CONTINUING THREAD</p>
+          <p class="section-label"><span>03</span>EXPERIENCES</p>
           <div class="experience-grid">
-            <h2>Experience,<br><em>translated into perspective.</em></h2>
+            <h2><em>Just my career so far.</em></h2>
             <div class="timeline">
               <article>
                 <i class="timeline-dot active"></i>
@@ -256,6 +248,8 @@ onUnmounted(() => window.removeEventListener('keydown', closeModal))
                 <span>2022 — 2025</span>
                 <h3>Software Engineer</h3>
                 <p>Dell Technologies</p>
+                <p>2024-2025: Software Engineer 2</p>
+                <p>2022-2024: Software Engineer 1</p>
                 <p class="muted">Enterprise engineering, software deployment automation, modernization, and data reporting.</p>
               </article>
             </div>
@@ -267,7 +261,7 @@ onUnmounted(() => window.removeEventListener('keydown', closeModal))
 
       <section id="work" class="section-pad reveal">
         <div class="section-inner">
-          <p class="section-label"><span>04</span><i></i>SELECTED WORK / IDEAS INTO SYSTEMS</p>
+          <p class="section-label"><span>04</span>SELECTED WORK(s) TO SHARE HERE</p>
           <div class="work-heading">
             <h2>Built with <em>intention.</em></h2>
             <div class="filters" aria-label="Filter projects">
@@ -312,25 +306,23 @@ onUnmounted(() => window.removeEventListener('keydown', closeModal))
 
       <section id="toolkit" class="section-pad reveal">
         <div class="section-inner">
-          <p class="section-label"><span>05</span><i></i>SKILLS / A WORKING VOCABULARY</p>
-          <h2 class="toolkit-heading">Skills are learnable.<br><em>Thinking is foundational.</em></h2>
+          <p class="section-label"><span>05</span>SKILLS I PICKED UP</p>
+          <h2 class="toolkit-heading">Skills are learnable.<em> Thinking is foundamental.</em></h2>
           <div class="toolkit-grid">
             <div v-for="(group, index) in toolkit" :key="group[0]">
               <span>0{{ index + 1 }} / {{ group[0].toUpperCase() }}</span>
               <ul><li v-for="tool in group.slice(1)" :key="tool">{{ tool }}</li></ul>
             </div>
           </div>
-          <p class="toolkit-note">A vocabulary for building and exploring, not a ranking of expertise. The right tool follows the problem.</p>
         </div>
       </section>
 
       <section id="books" class="books-section reveal">
         <div class="books-word" aria-hidden="true">BOOKS / BOOKS</div>
         <div class="section-inner section-pad">
-          <p class="section-label"><span>06</span><i></i>BOOKS / A PORTABLE LIBRARY</p>
+          <p class="section-label"><span>06</span>BOOKS</p>
           <div class="books-heading">
-            <h2>Books that I<br><em>carried with me.</em></h2>
-            <p>Some books become more than references. They leave behind a question, a way of seeing, or a language for something previously unnamed.</p>
+            <h2>Books that I<em> carried with me.</em></h2>
           </div>
           <div class="book-grid">
             <article v-for="(book, index) in books" :key="book.title" :class="{ alternate: index % 2 === 1 }">
@@ -345,20 +337,20 @@ onUnmounted(() => window.removeEventListener('keydown', closeModal))
       <section id="philosophy" class="philosophy-section reveal">
         <div class="philosophy-word" aria-hidden="true">POSSIBILITY / POSSIBILITY</div>
         <div class="section-inner">
-          <div class="philosophy-meta"><span>07 / JUST RANDOMW QUOTES</span><span>∴</span></div>
-          <blockquote>“To understand a system<br>is to imagine what it<br><em>could become.</em>”</blockquote>
-          <p><i></i>AN ONGOING PRACTICE OF CURIOSITY</p>
+          <div class="philosophy-meta"><span>07 JUST RANDOMW QUOTES</span><span>∴</span></div>
+          <blockquote>“To understand a system<br>is to imagine what it<em> could become.</em>”</blockquote>
         </div>
       </section>
 
       <section id="contact" class="section-pad contact-section reveal">
         <div class="section-inner">
-          <p class="section-label"><span>08</span><i></i>CONTACT / AN OPEN INVITATION</p>
+          <p class="section-label"><span>08</span>CONTACT OR JUST GIVE A WAVE</p>
           <div class="contact-grid">
-            <div><h2>Have an interesting<br><em>problem to solve?</em></h2><p>A shared curiosity. A better way of doing things. An idea that doesn’t quite fit in a box. Let’s begin there.</p></div>
+            <div><h2>Let's<em> connect!</em></h2><p>A shared curiosity. A better way of doing things. An idea that doesn’t quite fit in a box. Let’s begin there.</p>
+            <p><small>Caution: I'm an extreme introvert. Sometimes it took me longer to reply bc I had to convers in my head first...</small></p></div>
             <div class="contact-links">
-              <a href="https://github.com/AfiqahSani">GitHub (I shall tell you, I barely push :/)<small></small><span>↗</span></a>
-              <a href="https://www.linkedin.com/in/afiqahsani/">LinkedIn <small></small><span>↗</span></a>
+              <a href="https://github.com/AfiqahSani">GitHub ( I shall tell you, I barely push :/ )<small></small><span>↗</span></a>
+              <a href="https://www.linkedin.com/in/afiqah-a-bb026520a/">LinkedIn <small></small><span>↗</span></a>
               <a href="mailto:afiqahSani088@gmail.com">Email <small></small><span>↗</span></a>
               <a href="#contact">Resume <small>can't this be consider as my resume? 🙏</small><span>↗</span></a>
             </div>
@@ -368,26 +360,16 @@ onUnmounted(() => window.removeEventListener('keydown', closeModal))
 
       <section id="games" class="games-section reveal">
         <div class="section-inner section-pad">
-          <p class="section-label"><span>09</span><i></i>THE CASE FILES</p>
+          <p class="section-label"><span>09</span>GAMES I GREW INTEREST IN</p>
           <div class="games-heading">
             <div>
-              <h2>A little room<br><em>to investigate.</em></h2>
-              <p>An interactive mystery-solving experience where every discovered word brings you closer to the truth.</p>
+              <h2>A little room <em>to investigate.</em></h2>
             </div>
-            <span>CASE NO. 001<br>THE LAST BLOOM</span>
           </div>
           <div class="case-files-box">
-            <div class="case-files-preview" aria-label="Preview of The Case Files game">
-              <div class="case-files-preview-head"><span>CASE FILE / 001</span><span>INTERMEDIATE</span></div>
-              <div class="case-files-preview-body">
-                <span class="case-files-mark">THE<br>CASE FILES</span>
-                <div><p>AN INTERACTIVE MYSTERY</p><h3>The Last Bloom</h3><p>Every clue matters.<br>Every word has a purpose.</p></div>
-              </div>
-              <div class="case-files-preview-foot"><span>INVESTIGATE</span><span>DEDUCE</span><span>RESOLVE</span></div>
-            </div>
             <div class="case-files-intro">
-              <p class="game-label">DEDICATED GAME PAGE</p>
-              <h3>Follow the clues.<br><em>Find the truth.</em></h3>
+              <p class="game-label">CASE NO. 001 | THE YELLOW TULIP</p>
+              <h3>Follow the clues.<em>Find the truth.</em></h3>
               <p>Search the evidence, connect contradictions, and submit your final verdict in a standalone browser-based investigation.</p>
               <RouterLink class="case-files-cta" to="/games/the-case-files">Play The Case Files <span>↗</span></RouterLink>
             </div>
