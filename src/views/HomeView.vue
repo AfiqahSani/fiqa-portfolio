@@ -223,7 +223,7 @@ onUnmounted(() => window.removeEventListener('keydown', closeModal))
             <dl class="profile-list">
               <div><dt>Current Focus</dt><dd>Digital Transformation</dd></div>
               <div><dt>Foundation</dt><dd>Information Technology</dd></div>
-              <div><dt>Interests</dt><dd>AI, Architecture, Mathematics, Space</dd></div>
+              <div><dt>Interests</dt><dd>AI, Digitala Solutions Architecture, Mathematics, Space</dd></div>
               <div><dt>Approach</dt><dd>Observe / Question / Engineer / Refine</dd></div>
             </dl>
           </div>
